@@ -1,0 +1,19 @@
+## 1. Nedelja (5.11.2018. - 11.11.2018.)
+### Urađeno
+* Dodat CMake build system.
+* Postavljen sistem prozora uz GLFW.
+* Dodati baferi za tačke i elemente.
+* Dodati atributi pozicije i boje.
+* Dodati shader-i za tačke i fragmente.
+* Dodata mreža u XY-ravni.
+* Dodate matrice transformacija modela, prikaza i projekcije.
+* Napisana funkcija za generaciju oktanta sfere koristeći trougao i normalizaciju vektora udaljenosti između centra i tačke sfere.
+* Dodata sfera sa koje će se birati boja (biranje boje nije implementirano).
+* Dodata funkcija u shader tačaka koja računa boju sfere na osnovu ugla između pozitivnog dela X-ose i vektora predstavnika te tačke.
+* Dodat osnovni okvir za reagovanje na događaje tastature.
+### Planirano za narednu nedelju
+* Poboljšan prikaz mreže.
+* Kretanje "oka" kroz prostor uz pomoć događaja tastature
+* Rotacija kamere na osnovu događaja kretanja pokazivača.
+* Ograničenje kretanja i rotacije oka.
+* Još stvari.
