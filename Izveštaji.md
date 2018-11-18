@@ -17,3 +17,16 @@
 * Rotacija kamere na osnovu događaja kretanja pokazivača.
 * Ograničenje kretanja i rotacije oka.
 * Još stvari.
+
+## 2. Nedelja (12.11.2018. - 18.11.2018.)
+### Urađeno
+* Dodato translativno kretanje kamere kontrolisano tastaturom. Kretanje je srazmerno proteklom vremenu (nezavisno je od broja frejmova po sekundi). Kretanje je relativno usmerenju kamere.
+* Dodato rotaciono kretanje kamere kontrolisano pokazivačem.
+* Generisanje sfere (kroz kretanja trouglova) je pomereno iz glavne petlje u samu funkciju generisanja, zarad poboljšanja učinka.
+* Dodata refleksija sfere.
+* Dodata callback funkcija koja registruje pritiskanje dugmića miša.
+* Dodat "nišan".
+### Planirano za narednu nedelju
+* Funkcionalnost iscrtavanja poligonalne linije.
+* Prepoznavanje preseksa poligonalne linije.
+
