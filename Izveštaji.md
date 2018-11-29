@@ -30,3 +30,11 @@
 * Funkcionalnost iscrtavanja poligonalne linije.
 * Prepoznavanje preseksa poligonalne linije.
 
+## 3. Nedelja _(kolokvijumska)_ (12.11.2018. - 18.11.2018.)
+### Urađeno
+* Dodata jednačina za presek prave i `z = 0` ravni.
+* Dodata klasa za iscrtavanje poligonalnije linije.
+* Omogućeno iscrtavanje po `z = 0` ravni.
+### Planirano za narednu nedelju
+* Prepoznavanje preseksa poligonalne linije.
+* Izdvajanje svih objekata u klase i korišćenje OOP paradigme.
