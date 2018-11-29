@@ -1,4 +1,5 @@
 ## 1. Nedelja (5.11.2018. - 11.11.2018.)
+![1. nedelja](https://github.com/MATF-RG18/RG16-mozaik/blob/master/wiki_files/report_screenshots/01.png)
 ### Urađeno
 * Dodat CMake build system.
 * Postavljen sistem prozora uz GLFW.
@@ -19,6 +20,7 @@
 * Još stvari.
 
 ## 2. Nedelja (12.11.2018. - 18.11.2018.)
+![2. nedelja](https://github.com/MATF-RG18/RG16-mozaik/blob/master/wiki_files/report_screenshots/02.png)
 ### Urađeno
 * Dodato translativno kretanje kamere kontrolisano tastaturom. Kretanje je srazmerno proteklom vremenu (nezavisno je od broja frejmova po sekundi). Kretanje je relativno usmerenju kamere.
 * Dodato rotaciono kretanje kamere kontrolisano pokazivačem.
@@ -31,6 +33,7 @@
 * Prepoznavanje preseksa poligonalne linije.
 
 ## 3. Nedelja _(kolokvijumska)_ (19.11.2018. - 25.11.2018.)
+![3. nedelja](https://github.com/MATF-RG18/RG16-mozaik/blob/master/wiki_files/report_screenshots/03.png)
 ### Urađeno
 * Dodata jednačina za presek prave i `z = 0` ravni.
 * Dodata klasa za iscrtavanje poligonalnije linije.
