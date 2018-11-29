@@ -30,7 +30,7 @@
 * Funkcionalnost iscrtavanja poligonalne linije.
 * Prepoznavanje preseksa poligonalne linije.
 
-## 3. Nedelja _(kolokvijumska)_ (12.11.2018. - 18.11.2018.)
+## 3. Nedelja _(kolokvijumska)_ (19.11.2018. - 25.11.2018.)
 ### Urađeno
 * Dodata jednačina za presek prave i `z = 0` ravni.
 * Dodata klasa za iscrtavanje poligonalnije linije.
