@@ -41,3 +41,11 @@
 ### Planirano za narednu nedelju
 * Prepoznavanje preseksa poligonalne linije.
 * Izdvajanje svih objekata u klase i korišćenje OOP paradigme.
+
+## 4. Nedelja (26.11.2018. - 2.12.2018.)
+### Urađeno
+* Napravljena klasa koja je osnova svim oblicima.
+* Oblici (mreža, sfera...) su iz svojih zasebnih datoteka prebačeni u zasebne klase, koje nasleđuju klasu osnovnog oblika.
+* Napravljen "Upravljač oblicima" koji se bavi baferovanjem i iscrtavanjem oblika.
+### Planirano za narednu nedelju
+* Prepoznavanje preseksa poligonalne linije.
