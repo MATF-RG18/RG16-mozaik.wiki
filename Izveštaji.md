@@ -48,4 +48,11 @@
 * Oblici (mreža, sfera...) su iz svojih zasebnih datoteka prebačeni u zasebne klase, koje nasleđuju klasu osnovnog oblika.
 * Napravljen "Upravljač oblicima" koji se bavi baferovanjem i iscrtavanjem oblika.
 ### Planirano za narednu nedelju
-* Prepoznavanje preseksa poligonalne linije.
+* Prepoznavanje preseks poligonalne linije.
+
+## 5. Nedelja (3.12.2018. - 9.12.2018.)
+Ove nedelje nije ništa urađeno, radi se na algoritmu koji prepoznaje poligone nastale presecima duži, koji je još uvek u razvoju.
+
+### Planirano za sledeću nedelju
+* Funkcija za prepoznavanje preseka duži (korišćenjem sistema linearnih jednačina i Kramerovog pravila).
+* Funkcija koja će na osnovu tačaka i preseka, pretragom nalik na BFS da pronalazi zatvorene preseke duži.
