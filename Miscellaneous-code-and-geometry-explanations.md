@@ -1,4 +1,4 @@
-### Number of vertices per octant of a sphere (`color_sphere.cpp`)
+# Number of vertices per octant of a sphere (`color_sphere.cpp`)
 
 This number is directly related to the number of vertices of the to-be inflated triangle, and its number of vertices is related to the number of vertices per side with this visual explanation:
 
@@ -7,7 +7,7 @@ This number is directly related to the number of vertices of the to-be inflated 
 For the number of vertices per side n, the bottom side has (obviously) **n** vertices, the line above it has **n - 1** vertices, and so on, and so the number of vertices per triangle is sum of first n natural numbers: **n(n-1)/2**
 
 
-### Detection of polygons based on line intersections
+# Detection of polygons based on line intersections
 
 This is a specialized case of polygon detection, where the polygons must be convex (it is untested whether this algorithm actually works).
 
@@ -23,4 +23,6 @@ Given the example line segments **a**, **b**, **c**, **d**, **e** and **f**, the
 
 Complexity analysis:
 Each line segment must test for intersection with every other segment, so it's O(n) to test intersections, where n is the number of segments. The algorithm recursively repeats intersection testing for every segment, so the number of testings is O(n). Therefore, The resulting complexity is O(n * n) = O(n^2).
+
+Since the project is working with 1000 lines at most, the asymptotic number of calculations per added line segment is 1.000.000, which is not critical.
 
