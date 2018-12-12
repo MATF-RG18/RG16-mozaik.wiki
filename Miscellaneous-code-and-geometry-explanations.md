@@ -21,8 +21,12 @@ Given the example line segments **a**, **b**, **c**, **d**, **e** and **f**, the
 4. Third step is repeated recursively, until the cycle is found, i.e. if the same segment repeats in a path, or until there are no more segments to recursively process.
 5. When the search is exhausted, end.
 
-Complexity analysis:
+### Complexity analysis:
 Each line segment must test for intersection with every other segment, so it's O(n) to test intersections, where n is the number of segments. The algorithm recursively repeats intersection testing for every segment, so the number of testings is O(n). Therefore, The resulting complexity is O(n * n) = O(n^2).
 
 Since the project is working with 1000 lines at most, the asymptotic number of calculations per added line segment is 1.000.000, which is not critical.
 
+### Comments:
+
+* If the actual cycle exists, it will always be counted two times, since the search is symmetrical.
+* This algorithm only works on start-connected line segments, i.e. every segment can be reached by intersections from the starting segment. The relation of intersection is symmetric, thus the sufficient requirement is that there is only one connected component, in the context of the beforementioned relation.
