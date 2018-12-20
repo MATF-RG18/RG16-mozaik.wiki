@@ -56,3 +56,12 @@ Ove nedelje nije ništa urađeno, radi se na algoritmu koji prepoznaje poligone 
 ### Planirano za sledeću nedelju
 * Funkcija za prepoznavanje preseka duži (korišćenjem sistema linearnih jednačina i Kramerovog pravila).
 * Funkcija koja će na osnovu tačaka i preseka, pretragom nalik na BFS da pronalazi zatvorene preseke duži.
+
+## 5. Nedelja (10.12.2018. - 16.12.2018.)
+### Urađeno
+* Započet rad na algoritmu, koji je opisan u vikiju.
+* Dodato Kramerovo pravilo
+* Dodate strukture podataka koje će se koristiti u algoritmu. 
+* Funkcionalnost izdcojena u zasebnu klasu. 
+### Planirano za sledeću nedelju
+* Nastavak razvoja algoritma
