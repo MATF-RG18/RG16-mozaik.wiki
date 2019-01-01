@@ -65,3 +65,18 @@ Ove nedelje nije ništa urađeno, radi se na algoritmu koji prepoznaje poligone 
 * Funkcionalnost izdcojena u zasebnu klasu. 
 ### Planirano za sledeću nedelju
 * Nastavak razvoja algoritma
+
+## 7. Nedelja (17.12.2018. - 23.12.2018.)
+Ove nedelje nije ništa objavljeno, zbog komplikacija pri razvoju algoritma.
+### Planirano za sledeću nedelju
+* Dalji razvoj algoritma.
+
+## 8. Nedelja (24.12.2018. - 31.12.2018.)
+### Urađeno
+* Projekat izmenjen tako da poligoni više nisu crtani od strane korisnika, već su unapred definisani, u obliku mreže kvadrata u ravni (zbog kompleksnosti potrebnog algoritma).
+* Kod počišćen i dodatno komentarisan.
+* Dodata klasa "Pločice" kao još jedan Oblik.
+* Dodatno uređena Shape klasa, tako da ima parametre konstruktora koje klase koje je nasleđuju moraju proslediti.
+* Dodat kod u fragment shader koji odbacuje sve fragmente koji su crne boje (crna boja označava invalidni fragment).
+* Popravljeno biranje boje (pre ovogs, boja je greškom uzimana sa "nišana" koji je svakako beo) 
+* Omogućeno bojenje kvadrata (pločica) bojom izabranom sa sfere.
